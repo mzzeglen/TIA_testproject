@@ -4,7 +4,9 @@
   <SW.Blocks.GlobalDB ID="0">
     <AttributeList>
       <Interface><Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v5">
-  <Section Name="Static" />
+  <Section Name="Static">
+    <Member Name="test1" Datatype="Bool" />
+  </Section>
 </Sections></Interface>
       <MemoryLayout>Optimized</MemoryLayout>
       <MemoryReserve>100</MemoryReserve>
